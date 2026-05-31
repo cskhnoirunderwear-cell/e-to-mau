@@ -1,0 +1,24 @@
+{
+  "name": "Be To Mau",
+  "short_name": "To Mau",
+  "description": "App ve tranh to mau offline cho tre em.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fffdf6",
+  "theme_color": "#fff7df",
+  "orientation": "landscape-primary",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
